@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_surface">#1A1C1E</color>
+    <color name="widget_primary">#9ECAFF</color>
+    <color name="widget_on_surface">#E2E2E6</color>
+    <color name="widget_on_primary">#003258</color>
+    <color name="widget_container">#00497D</color>
+    <color name="widget_on_container">#D1E4FF</color>
+    <color name="widget_on_surface_variant">#C3C7CF</color>
+    <color name="widget_status_online">#81C995</color>
+    <color name="widget_status_dnd">#FFB4AB</color>
+    <color name="widget_status_offline">#8F9099</color>
+    <color name="launcher_background">#00497D</color>
+    <color name="launcher_foreground">#D1E4FF</color>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_surface">#FDFBFF</color>
+    <color name="widget_primary">#0061A4</color>
+    <color name="widget_on_surface">#1A1C1E</color>
+    <color name="widget_on_primary">#FFFFFF</color>
+    <color name="widget_container">#D1E4FF</color>
+    <color name="widget_on_container">#001D36</color>
+    <color name="widget_on_surface_variant">#43474E</color>
+    <!-- Kiosk status on the widget: fixed, so it means the same on every wallpaper. -->
+    <color name="widget_status_online">#2E7D32</color>
+    <color name="widget_status_dnd">#BA1A1A</color>
+    <color name="widget_status_offline">#75777F</color>
+    <color name="launcher_background">#0061A4</color>
+    <color name="launcher_foreground">#FFFFFF</color>
+</resources>

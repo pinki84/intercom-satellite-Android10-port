@@ -1,3 +1,4 @@
+Attempt to port to android 10,it works but testing need to be done.
 # Intercom Satellite
 
 An Android intercom for [Kiosk Satellite](https://github.com/jxlarrea/kiosk-satellite). Call your kiosks from your phone, take their calls on a headset or in the car, see who is at the door on video, and make announcements to several rooms at once.
